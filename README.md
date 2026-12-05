@@ -21,9 +21,9 @@
 
 ### Блок-схема
 
-![Блок-схема](images/block_scheme.png)
+![Блок-схема](block_scheme%202.png)
 
-[Открыть блок-схему](images/block_scheme.png)
+[Открыть блок-схему](block_scheme%202.png)
 
 ## 2. Реализация программы
 
